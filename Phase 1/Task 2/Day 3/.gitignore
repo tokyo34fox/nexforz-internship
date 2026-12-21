@@ -1,0 +1,7 @@
+# WiFi credentials
+firmware/secrets.h
+secrets.h
+
+# Other files
+.vscode/
+*.log
