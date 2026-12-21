@@ -1,0 +1,11 @@
+ESP32 Arduino Core: 3.3.11
+
+Required Libraries:
+- DHT sensor library (Adafruit)
+- PubSubClient
+- ArduinoJson
+- ArduinoOTA (ESP32 Arduino Core)
+
+Board: ESP32 Dev Module
+Framework: Arduino
+Partition Scheme: Minimal SPIFFS (1.9 MB APP with OTA)
